@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>osqp_eigen</name>
+  <version>0.8.1</version>
+  <description>Vendor package for OSQP-Eigen v0.8.1.</description>
+
+  <maintainer email="t-hiraoka@jsk.imi.i.u-tokyo.ac.jp">Takuma-Hiraoka</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>cmake</build_depend>
+  <build_depend>git</build_depend>
+  <depend>eigen</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
